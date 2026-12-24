@@ -25,7 +25,7 @@ To verify the source, run `shasum -a 256 contracts/SpiceToken.sol`. The expected
 
 ## Security review
 
-Vaultline Security’s November 8, 2026 initial report covers `SpiceToken.sol` and excludes imported contracts. It lists three open informational findings and no high, medium or low findings. The report does not identify a repository or commit.
+[Vaultline Security’s November 8, 2026 initial report (PDF)](audits/Vaultline-SPICE-Token-2026-11-08.pdf) covers `SpiceToken.sol` and excludes imported contracts. It lists three open informational findings and no high, medium or low findings. The report does not identify a repository or commit.
 
 ## Deployment
 
